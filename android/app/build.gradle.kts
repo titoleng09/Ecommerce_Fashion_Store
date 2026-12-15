@@ -5,7 +5,11 @@ plugins {
 }
 
 android {
+<<<<<<< HEAD
     namespace = "com.example.fashion_store"
+=======
+    namespace = "com.example.ecommerce_fashion_store"
+>>>>>>> e3410044a19874a1ff84fb7be9fdb3fd1177bd06
     compileSdk = flutter.compileSdkVersion
     ndkVersion = flutter.ndkVersion
 
@@ -16,7 +20,11 @@ android {
 
     defaultConfig {
         // TODO: Specify your own unique Application ID (https://developer.android.com/studio/build/application-id.html).
+<<<<<<< HEAD
         applicationId = "com.example.fashion_store"
+=======
+        applicationId = "com.example.ecommerce_fashion_store"
+>>>>>>> e3410044a19874a1ff84fb7be9fdb3fd1177bd06
         // You can update the following values to match your application needs.
         // For more information, see: https://flutter.dev/to/review-gradle-config.
         minSdk = flutter.minSdkVersion

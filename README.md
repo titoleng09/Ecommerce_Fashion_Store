@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 # fashion_store
+=======
+# ecommerce_fashion_store
+>>>>>>> e3410044a19874a1ff84fb7be9fdb3fd1177bd06
 
 A new Flutter project.
 

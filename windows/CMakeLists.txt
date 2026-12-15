@@ -1,10 +1,18 @@
 # Project-level configuration.
 cmake_minimum_required(VERSION 3.14)
+<<<<<<< HEAD
 project(fashion_store LANGUAGES CXX)
 
 # The name of the executable created for the application. Change this to change
 # the on-disk name of your application.
 set(BINARY_NAME "fashion_store")
+=======
+project(ecommerce_fashion_store LANGUAGES CXX)
+
+# The name of the executable created for the application. Change this to change
+# the on-disk name of your application.
+set(BINARY_NAME "ecommerce_fashion_store")
+>>>>>>> e3410044a19874a1ff84fb7be9fdb3fd1177bd06
 
 # Explicitly opt in to modern CMake behaviors to avoid warnings with recent
 # versions of CMake.

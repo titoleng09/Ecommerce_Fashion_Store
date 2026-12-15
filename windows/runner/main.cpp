@@ -27,7 +27,11 @@ int APIENTRY wWinMain(_In_ HINSTANCE instance, _In_opt_ HINSTANCE prev,
   FlutterWindow window(project);
   Win32Window::Point origin(10, 10);
   Win32Window::Size size(1280, 720);
+<<<<<<< HEAD
   if (!window.Create(L"fashion_store", origin, size)) {
+=======
+  if (!window.Create(L"ecommerce_fashion_store", origin, size)) {
+>>>>>>> e3410044a19874a1ff84fb7be9fdb3fd1177bd06
     return EXIT_FAILURE;
   }
   window.SetQuitOnClose(true);

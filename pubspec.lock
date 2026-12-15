@@ -139,6 +139,7 @@ packages:
     description: flutter
     source: sdk
     version: "0.0.0"
+<<<<<<< HEAD
   google_fonts:
     dependency: "direct main"
     description:
@@ -147,6 +148,8 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "6.3.3"
+=======
+>>>>>>> e3410044a19874a1ff84fb7be9fdb3fd1177bd06
   hive_ce:
     dependency: transitive
     description:

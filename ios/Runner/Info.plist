@@ -7,7 +7,11 @@
 	<key>CFBundleDevelopmentRegion</key>
 	<string>$(DEVELOPMENT_LANGUAGE)</string>
 	<key>CFBundleDisplayName</key>
+<<<<<<< HEAD
 	<string>Fashion Store</string>
+=======
+	<string>Ecommerce Fashion Store</string>
+>>>>>>> e3410044a19874a1ff84fb7be9fdb3fd1177bd06
 	<key>CFBundleExecutable</key>
 	<string>$(EXECUTABLE_NAME)</string>
 	<key>CFBundleIdentifier</key>
@@ -15,7 +19,11 @@
 	<key>CFBundleInfoDictionaryVersion</key>
 	<string>6.0</string>
 	<key>CFBundleName</key>
+<<<<<<< HEAD
 	<string>fashion_store</string>
+=======
+	<string>ecommerce_fashion_store</string>
+>>>>>>> e3410044a19874a1ff84fb7be9fdb3fd1177bd06
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>

@@ -1,6 +1,10 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <application
+<<<<<<< HEAD
         android:label="fashion_store"
+=======
+        android:label="ecommerce_fashion_store"
+>>>>>>> e3410044a19874a1ff84fb7be9fdb3fd1177bd06
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity
